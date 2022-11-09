@@ -1,0 +1,3 @@
+Welcome to the royalBot-Discord.js-Bot wiki!
+
+Soon...
